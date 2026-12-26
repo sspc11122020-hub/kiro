@@ -1,28 +1,15 @@
 [
   {
-  "verson": "1.3",
-  "Updet_URL": "https://www.ytvplus.buzz/#/app",
-
+    "verson": "1.4",
+    "Updet_URL": "https://www.ytvplus.buzz/#/app",
     "api": "https://pc.ytvplus.buzz/ytvplus",
     "api2": "https://mob.ytvplus.buzz/ytvplus",
-
-
-    
-    "webhook": " https://webhook.site/63766d3d-581c-4577-9920-c0994e0cbd0a",
-    
-  "Allow_passage": "yes",
-  "Message": "تم إجراء تحسينات على السيرفرات الخاصة بتطبيق ياسين تيفي بلس . تابعنا على التلجرام: @Yacinetv_plus",
-  "Telegram": "https://t.me/Yacinetv_plus",
-  "TelegramBanner": "https://raw.githubusercontent.com/sspc11122020-hub/kiro/refs/heads/main/Gemini_Generated_Image_x5xvzx5xvzx5xvzx.jpg",
-
+    "Allow_passage": "yes",
+    "Message": "تم إجراء تحسينات على السيرفرات الخاصة بتطبيق ياسين تيفي بلس. تابعنا على التلجرام: @Yacinetv_plus",
+    "Telegram": "Yacinetv_plus",
     "SocialMediaAccounts": "https://raw.githubusercontent.com/sspc11122020-hub/kiro/refs/heads/main/SocialMediaAccounts.json",
-    
-    
-    
-
-       "PopAd_URL_ForTv": "https://wfegsrdfbg.blogspot.com",
-    
-      "PopAd_URL": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0",
-  "PopAd_URL2": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0"
-}
+    "Dawnloder": "aftv.news/7888826",
+    "PopAd_URL_ForTv": "https://wfegsrdfbg.blogspot.com",
+    "PopAd_URL": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0"
+  }
 ]
