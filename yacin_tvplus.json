@@ -4,7 +4,7 @@
     "Updet_URL": "https://www.ytvplus.buzz/#/app",
     "api": "https://pc.ytvplus.buzz/ytvplus",
     "api2": "https://mob.ytvplus.buzz/ytvplus",
-    "Allow_passage": "no",
+    "Allow_passage": "yes",
     "Message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس ",
     "Telegram": "Yacinetv_plus",
     "SocialMediaAccounts": "https://raw.githubusercontent.com/sspc11122020-hub/kiro/refs/heads/main/SocialMediaAccounts.json",
