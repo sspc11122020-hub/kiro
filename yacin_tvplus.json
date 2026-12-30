@@ -1,15 +1,17 @@
 [
   {
-    "verson": "1.5",
-    "Updet_URL": "https://www.ytvplus.buzz/#/app",
-    "api": "https://pc.ytvplus.buzz/ytvplus",
-    "api2": "https://mob.ytvplus.buzz/ytvplus",
-    "Allow_passage": "yes",
-    "Message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس ",
-    "Telegram": "Yacinetv_plus",
-    "SocialMediaAccounts": "https://raw.githubusercontent.com/sspc11122020-hub/kiro/refs/heads/main/SocialMediaAccounts.json",
-    "Dawnloder": "aftv.news/7888826",
-    "PopAd_URL_ForTv": "https://wfegsrdfbg.blogspot.com",
-    "PopAd_URL": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0"
+    "version": "1.5",
+    "update_url": "https://www.ytvplus.buzz/#/app",
+    "servers": [
+      "https://pc.ytvplus.buzz/ytvplus",
+      "https://mob.ytvplus.buzz/ytvplus"
+    ],
+    "allow_passage": "yes",
+    "message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس",
+    "telegram": "Yacinetv_plus",
+    "social_media_accounts": "https://raw.githubusercontent.com/sspc11122020-hub/kiro/refs/heads/main/SocialMediaAccounts.json",
+    "downloader": "aftv.news/7888826",
+    "pop_ad_url_for_webview": "https://wfegsrdfbg.blogspot.com",
+    "pop_ad_url": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0"
   }
 ]
