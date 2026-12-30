@@ -2,8 +2,8 @@
   {
     "verson": "1.5",
     "Updet_URL": "https://www.ytvplus.buzz/#/app",
-    "api": "https://pc.ytvplus.buzz",
-    "api2": "https://mob.ytvplus.buzz",
+    "api": "https://pc.ytvplus.buzz/ytvplus",
+    "api2": "https://mob.ytvplus.buzz/ytvplus",
     "Allow_passage": "yes",
     "Message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس ",
     "Telegram": "Yacinetv_plus",
