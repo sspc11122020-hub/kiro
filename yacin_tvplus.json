@@ -3,8 +3,8 @@
     "version": "1.5",
     "update_url": "https://www.ytvplus.buzz/#/app",
     "servers": [
-      "https://pc.ytvplus.buzz/ytvplus",
-      "https://mob.ytvplus.buzz/ytvplus"
+      "https://pc.ytvplus.buzz",
+      "https://mob.ytvplus.buzz"
     ],
     "allow_passage": "yes",
     "message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس",
