@@ -1,0 +1,21 @@
+[
+  {
+    "version": "1.4",
+    "update_url": "https://www.ytvplus.buzz/#/app",
+    "servers": [
+      "https://pc.ytvplus.buzz",
+      "https://mob.ytvplus.buzz"
+    ],
+    "allow_passage": "yes",
+    "message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس",
+    "telegram": "Yacinetv_plus",
+    "social_media_accounts": "",
+    "downloader": "aftv.news/7888826",
+    "pop_ad_url_for_webview": "",
+    "pop_ad_url": "",
+    "ads": false,
+    "banner": true,
+    "interstitial": true,
+    "rewarded": true
+  }
+]
