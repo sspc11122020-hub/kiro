@@ -4,7 +4,8 @@
     "update_url": "https://www.ytvplus.buzz/#/app",
     "servers": [
       "https://pc.ytvplus.buzz",
-      "https://mob.ytvplus.buzz"
+      "https://pc.ytvplus.buzz",
+      "https://proj-k1gr.onrender.com"
     ],
     "allow_passage": "yes",
     "message": "مرحبا بك في التحديث الجديد من ياسين تيفي بلس",
