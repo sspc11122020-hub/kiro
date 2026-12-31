@@ -12,6 +12,10 @@
     "social_media_accounts": "",
     "downloader": "aftv.news/7888826",
     "pop_ad_url_for_webview": "https://wfegsrdfbg.blogspot.com",
-    "pop_ad_url": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0"
+    "pop_ad_url": "https://asiafilm.org/4/82cf69c99b49c6b4d9851416378977e0",
+    "ads": true,
+    "banner": true,
+    "interstitial": true,
+    "rewarded": true
   }
 ]
